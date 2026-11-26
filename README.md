@@ -5,8 +5,6 @@
 <br/>
 
 ![Profile views](https://komarev.com/ghpvc/?username=ErikPDev&color=00FF7F&style=flat-square&label=profile+views)
-[![Website](https://img.shields.io/badge/er1k.org-00FF7F?style=flat-square&logo=todoist&logoColor=black)](https://er1k.org)
-[![Email](https://img.shields.io/badge/me%40er1k.org-00FF7F?style=flat-square&logo=gmail&logoColor=black)](mailto:me@er1k.org)
 
 </div>
 
